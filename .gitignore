@@ -1,0 +1,14 @@
+# Executables
+*.exe
+*.out
+
+# Object files
+*.obj
+*.o
+
+# IDE specific
+.vscode/
+.idea/
+
+# Local CSV data (Optional: keep if you want to show a sample, but usually ignored)
+# trade_history.csv

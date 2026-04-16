@@ -1,0 +1,3 @@
+TradeID,BuyerID,SellerID,Price,Quantity,Timestamp
+1,4,1,150.5,10,4
+2,2,1,150,10,6
